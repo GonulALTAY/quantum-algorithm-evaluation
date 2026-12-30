@@ -21,7 +21,7 @@ A basis state $|101\rangle$ follows from applying X on q0 and q2 of $|000\rangle
 
 For a single qubit, write
 $$|\psi(\theta,\phi)\rangle=\cos(\theta/2)|0\rangle+e^{i\phi}\sin(\theta/2)|1\rangle.$$
-Apply $R_y(\theta)$ then $P(\phi)=\operatorname{diag}(1,e^{i\phi})$. Measuring in Z determines only the polar angle, not the relative azimuthal phase. For example, states $|+\rangle$ and $|+i\rangle$ both give equal Z probabilities yet differ in X and Y measurements. Applying $R_z(\phi)$ in place of P gives the same state up to a global phase.
+Apply $R_y(\theta)$ then $P(\phi)=\mathrm{diag}(1,e^{i\phi})$. Measuring in Z determines only the polar angle, not the relative azimuthal phase. For example, states $|+\rangle$ and $|+i\rangle$ both give equal Z probabilities yet differ in X and Y measurements. Applying $R_z(\phi)$ in place of P gives the same state up to a global phase.
 
 ### Entangled states
 
@@ -29,7 +29,7 @@ A Bell state is prepared by H(q0), CX(q0,q1) from zero; amplitudes should be $(1
 
 ### Preparing a general two-qubit state
 
-For target $a_{00},a_{01},a_{10},a_{11}$, let $w_j=\sqrt{|a_{j0}|^2+|a_{j1}|^2}$. First rotate q0 by $2\operatorname{atan2}(w_1,w_0)$. On q1, use a controlled rotation conditioned on q0=0 with angle $2\operatorname{atan2}(|a_{01}|,|a_{00}|)$, and a second conditioned on q0=1 with angle $2\operatorname{atan2}(|a_{11}|,|a_{10}|)$. Skip the rotation on an exactly empty branch. Open control uses X before and after the controlled gate. The resulting amplitudes are the nonnegative magnitudes. To set each relative complex phase, X-flip the zero bits of its basis label, apply controlled P to the resulting all-one pattern, then undo the X gates. Subtract a common reference phase; this preserves fidelity. The lab exercises sparse targets, complex coefficients, and random normalised targets.
+For target $a_{00},a_{01},a_{10},a_{11}$, let $w_j=\sqrt{|a_{j0}|^2+|a_{j1}|^2}$. First rotate q0 by $2\mathrm{atan2}(w_1,w_0)$. On q1, use a controlled rotation conditioned on q0=0 with angle $2\mathrm{atan2}(|a_{01}|,|a_{00}|)$, and a second conditioned on q0=1 with angle $2\mathrm{atan2}(|a_{11}|,|a_{10}|)$. Skip the rotation on an exactly empty branch. Open control uses X before and after the controlled gate. The resulting amplitudes are the nonnegative magnitudes. To set each relative complex phase, X-flip the zero bits of its basis label, apply controlled P to the resulting all-one pattern, then undo the X gates. Subtract a common reference phase; this preserves fidelity. The lab exercises sparse targets, complex coefficients, and random normalised targets.
 
 Example: $[1,2i,-1,i]/\sqrt7$ has branch magnitudes $\sqrt{5/7}$ and $\sqrt{2/7}$. The rotations are $2\arctan\sqrt{2/5}$, $2\arctan 2$, and $\pi/2$. The corresponding relative phases are determined from the four target coefficients. Verify that probabilities alone would fail to verify this preparation.
 
