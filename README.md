@@ -4,8 +4,6 @@
 
 Quantum algorithms are best understood through the correspondence between their mathematical claims, circuit implementations and observable outcomes. This repository develops that correspondence using complete teaching modules, explicit gate-level simulation, failure experiments, analytic reference calculations, assessments and reproducible code.
 
-**Repository maintainer:** Dr. Gönül Altay ([GitHub profile](https://github.com/GonulALTAY)).  
-**Scope:** independent academic learning resource; no proprietary research code, datasets or hardware results. The teaching design and code should be reviewed by the maintainer before classroom or portfolio use.
 
 ## Learning pathway
 
