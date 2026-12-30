@@ -1,0 +1,19 @@
+# References and further reading
+
+The teaching sequence, derivations, code, examples, plots and assessments in this repository are independently written from standard quantum computing principles. External resources are linked for study and verification; their original course materials, notebooks and illustrations are not redistributed.
+
+| ID | Source | Relevance |
+|---|---|---|
+| R1 | John Watrous, IBM Quantum Learning, [Basics of quantum information: Single systems](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/single-systems/introduction). | Quantum states, unitary transformations and measurements. |
+| R2 | Möttönen, M., Vartiainen, J. J., Bergholm, V., & Salomaa, M. M. (2005). Transformation of quantum states using uniformly controlled rotations. [arXiv:quant-ph/0407010](https://arxiv.org/abs/quant-ph/0407010). | General state synthesis and resource scaling. |
+| R3 | Bennett, C. H., Brassard, G., Crépeau, C., Jozsa, R., Peres, A., & Wootters, W. K. (1993). Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels. *Physical Review Letters*, 70, 1895–1899. [DOI](https://doi.org/10.1103/PhysRevLett.70.1895). | Original teleportation protocol. |
+| R4 | IBM Quantum Learning, [Quantum teleportation](https://quantum.cloud.ibm.com/learning/en/modules/computer-science/quantum-teleportation); Massar, S. & Popescu, S. (1995), Optimal extraction of information from finite quantum ensembles, *Physical Review Letters*, 74, 1259, [DOI](https://doi.org/10.1103/PhysRevLett.74.1259). | Circuit implementation and limitations of extracting an unknown state. |
+| R5 | Deutsch, D. (1985). Quantum theory, the Church–Turing principle and the universal quantum computer. *Proceedings of the Royal Society A*, 400, 97–117. [DOI](https://doi.org/10.1098/rspa.1985.0070). | Foundational quantum computation and query problem. |
+| R6 | IBM Quantum Learning, [Deutsch's algorithm](https://eu-de.quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/quantum-query-algorithms/deutsch-algorithm). | Modern exact circuit formulation, phase kickback. |
+| R7 | Grover, L. K. (1996). A fast quantum mechanical algorithm for database search. *Proceedings of the 28th ACM Symposium on Theory of Computing*. [arXiv:quant-ph/9605043](https://arxiv.org/abs/quant-ph/9605043). | Quadratic query improvement for unstructured search. |
+| R8 | IBM Quantum Learning, [Description of Grover's algorithm](https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/grover-algorithm/grover-algorithm-description), [geometric interpretation](https://quantum.cloud.ibm.com/learning/en/modules/computer-science/grovers). | Oracle, reflection operators, iteration count and limits. |
+| R9 | Deutsch, D., & Jozsa, R. (1992). Rapid solution of problems by quantum computation. *Proceedings of the Royal Society A*, 439, 553–558. [DOI](https://doi.org/10.1098/rspa.1992.0167). | Constant/balanced promise problem. |
+| R10 | Bernstein, E., & Vazirani, U. (1997). Quantum complexity theory. *SIAM Journal on Computing*, 26, 1411–1473. [DOI](https://doi.org/10.1137/S0097539796300921); Simon, D. R. (1997). On the power of quantum computation. *SIAM Journal on Computing*, 26, 1474–1483. [DOI](https://doi.org/10.1137/S0097539796298637). | Affine hidden strings, hidden XOR period, query access. |
+| R11 | Schuld, M., Bergholm, V., Gogolin, C., Izaac, J., & Killoran, N. (2019). Evaluating analytic gradients on quantum hardware. [arXiv:1811.11184](https://arxiv.org/abs/1811.11184). | Conditions and implementation of parameter-shift gradients. |
+
+The external SDK bridge uses standard Qiskit APIs and is optional. See [the SDK documentation](https://quantum.cloud.ibm.com/docs/en/api/qiskit) before using an actual backend.

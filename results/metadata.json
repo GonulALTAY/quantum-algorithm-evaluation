@@ -1,0 +1,22 @@
+{
+  "seed": 20261230,
+  "shots_per_sample": 1024,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "backend": "local NumPy statevector; sampled counts from exact probabilities; analytic toy noise",
+  "hardware_runs": 0,
+  "max_grover_formula_error": 1.509903313490213e-14,
+  "min_preparation_fidelity": 0.9999999999999991,
+  "min_corrected_teleportation_fidelity": 1.0,
+  "rows": {
+    "preparation": 31,
+    "phase": 25,
+    "teleportation": 40,
+    "deutsch": 12,
+    "grover": 65,
+    "noise": 60,
+    "variational": 31
+  },
+  "final_variational_energy": -0.9999999995547737
+}

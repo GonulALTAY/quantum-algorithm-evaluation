@@ -1,0 +1,41 @@
+test_bit_order (test_quantum.CircuitTests.test_bit_order) ... ok
+test_cnot_truth_table (test_quantum.CircuitTests.test_cnot_truth_table) ... ok
+test_control_validation (test_quantum.CircuitTests.test_control_validation) ... ok
+test_global_phase_metric (test_quantum.CircuitTests.test_global_phase_metric) ... ok
+test_h_squared (test_quantum.CircuitTests.test_h_squared) ... ok
+test_normalization_validation (test_quantum.CircuitTests.test_normalization_validation) ... ok
+test_parallel_depth (test_quantum.CircuitTests.test_parallel_depth) ... ok
+test_seed (test_quantum.CircuitTests.test_seed) ... ok
+test_wilson_edges (test_quantum.CircuitTests.test_wilson_edges) ... ok
+test_all_oracle_basis_mappings (test_quantum.DeutschTests.test_all_oracle_basis_mappings) ... ok
+test_all_promises (test_quantum.DeutschTests.test_all_promises) ... ok
+test_missing_final_h (test_quantum.DeutschTests.test_missing_final_h) ... ok
+test_wrong_ancilla (test_quantum.DeutschTests.test_wrong_ancilla) ... ok
+test_bv (test_quantum.ExtensionTests.test_bv) ... ok
+test_dj (test_quantum.ExtensionTests.test_dj) ... ok
+test_ground_energy (test_quantum.ExtensionTests.test_ground_energy) ... ok
+test_parameter_shift (test_quantum.ExtensionTests.test_parameter_shift) ... ok
+test_simon_support (test_quantum.ExtensionTests.test_simon_support) ... ok
+test_diffusion_matrix (test_quantum.GroverTests.test_diffusion_matrix) ... ok
+test_four_items_exact (test_quantum.GroverTests.test_four_items_exact) ... ok
+test_noise_endpoints (test_quantum.GroverTests.test_noise_endpoints) ... ok
+test_optimal_first_peak (test_quantum.GroverTests.test_optimal_first_peak) ... ok
+test_oracle_signs (test_quantum.GroverTests.test_oracle_signs) ... ok
+test_reject_invalid_marks (test_quantum.GroverTests.test_reject_invalid_marks) ... ok
+test_theory_single_multiple (test_quantum.GroverTests.test_theory_single_multiple) ... ok
+test_interference_readout (test_quantum.KickbackTests.test_interference_readout) ... ok
+test_non_eigenstate_entangles (test_quantum.KickbackTests.test_non_eigenstate_entangles) ... ok
+test_relative_phase (test_quantum.KickbackTests.test_relative_phase) ... ok
+test_ghz (test_quantum.PrepTests.test_ghz) ... ok
+test_parametric_amplitude (test_quantum.PrepTests.test_parametric_amplitude) ... ok
+test_two_qubit_arbitrary (test_quantum.PrepTests.test_two_qubit_arbitrary) ... ok
+test_two_qubit_sparse (test_quantum.PrepTests.test_two_qubit_sparse) ... ok
+test_sdk (test_quantum.SDKTests.test_sdk) ... skipped 'optional Qiskit not installed'
+test_all_branches (test_quantum.TeleportTests.test_all_branches) ... ok
+test_ensemble_corrected (test_quantum.TeleportTests.test_ensemble_corrected) ... ok
+test_no_classical_message (test_quantum.TeleportTests.test_no_classical_message) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.111s
+
+OK (skipped=1)

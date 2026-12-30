@@ -1,0 +1,7 @@
+PASS 01-state-preparation.ipynb: 5 Python cells
+PASS 02-phase-kickback.ipynb: 5 Python cells
+PASS 03-teleportation.ipynb: 5 Python cells
+PASS 04-deutsch.ipynb: 5 Python cells
+PASS 05-grover.ipynb: 5 Python cells
+PASS 06-advanced-extension.ipynb: 5 Python cells
+PASS 30 Python code cells; optional SDK branch only if installed.
